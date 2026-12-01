@@ -15,7 +15,7 @@ require (
 	github.com/redis/go-redis/v9 v9.24.1
 	go.mongodb.org/mongo-driver/v2 v2.10.1
 	go.yaml.in/yaml/v4 v4.0.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
